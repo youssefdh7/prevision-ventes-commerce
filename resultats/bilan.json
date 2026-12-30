@@ -1,0 +1,39 @@
+{
+  "choisi_sur_validation": "Régression Ridge",
+  "validation": {
+    "Référence : semaine passée": {
+      "erreur_moyenne": 195.6202197802198,
+      "erreur_pourcent": 13.181715066998112
+    },
+    "Référence : même jour, 4 semaines": {
+      "erreur_moyenne": 162.43592032967032,
+      "erreur_pourcent": 11.038905254383064
+    },
+    "Régression Ridge": {
+      "erreur_moyenne": 125.51055955253238,
+      "erreur_pourcent": 8.101825162414668
+    },
+    "Arbres (gradient boosting)": {
+      "erreur_moyenne": 138.71448908659508,
+      "erreur_pourcent": 9.127598404419679
+    }
+  },
+  "test": {
+    "Référence : semaine passée": {
+      "erreur_moyenne": 213.53252747252742,
+      "erreur_pourcent": 10.853433726665289
+    },
+    "Référence : même jour, 4 semaines": {
+      "erreur_moyenne": 172.24862637362637,
+      "erreur_pourcent": 8.581443375396079
+    },
+    "Régression Ridge": {
+      "erreur_moyenne": 151.45587100710574,
+      "erreur_pourcent": 7.88432689279837
+    },
+    "Arbres (gradient boosting)": {
+      "erreur_moyenne": 161.00322105673146,
+      "erreur_pourcent": 8.167939259399201
+    }
+  }
+}
